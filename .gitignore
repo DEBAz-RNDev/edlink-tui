@@ -1,0 +1,15 @@
+# temporary JS/HTML cache from API discovery
+.cache_js/
+
+# session cookies & cache runtime (JANGAN pernah commit)
+edlink_cookies.json
+_SYSTEM_AGENT/token_cache.json
+_SYSTEM_AGENT/*.tmp
+_SYSTEM_AGENT/*.json
+_SYSTEM_AGENT/*.json.*
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
